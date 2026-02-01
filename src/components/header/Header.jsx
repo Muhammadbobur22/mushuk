@@ -6,7 +6,7 @@ const Header = () => {
   return (
     <div className='container'>
       <header>
-        <h2>Maxsumam uchun hammasi tekin</h2>
+        <h2>Teacherim uchun hammasi tekin !</h2>
         <div className="images_header">
             <img src={header} alt="" />
                <img src={email} alt="" />
