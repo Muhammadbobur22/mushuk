@@ -1,0 +1,15 @@
+header{
+    padding: 50px 30px;
+    display: flex;
+    gap: 523px;
+    margin-left: 250px;
+}
+header h2{
+    letter-spacing: 1px;
+    font-size: 30px;
+}
+header .images_header{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}

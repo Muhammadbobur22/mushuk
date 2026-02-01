@@ -1,0 +1,24 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+
+  
+
+
+
+
+
+
+}
+*{
+    margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+.all {
+  display: flex; 
+  height: 100vh;
+}
+
+
